@@ -23,5 +23,3 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: An explanation of setInterval and clearInterval for r the Daily special countdown (my personal feature) .
 - What I kept, changed or rejected, and why: I kept the structure and wrote the TODO parts myself (for example handleChangeQty, handleRemove, the total and the validation rules).
 - One thing the AI got wrong and how I fixed it: none
-- i use my friend shop's :
-  (id: "2518745-Sedap Corners",name: "Cafe Mahallah Siddiq",)
