@@ -540,3 +540,7 @@ a.card:hover {
   margin-bottom: 1rem;
   border-left: 4px solid #00695c;
 }
+a.vendor-card {
+  text-decoration: none;
+  color: inherit;
+}
