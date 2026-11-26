@@ -15,6 +15,8 @@ The React Compiler is not enabled on this template because of its impact on dev 
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
 
-- vendors that i collad with :
+- vendors that i collab with :
   1.2518745 - Sedap Corners
   2.2411925 - Furtive Katfe
+
+  Firebase project ID:campuseats-2416015
