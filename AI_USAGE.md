@@ -23,3 +23,25 @@ Add a new section every week, before you tag. Did not use AI? Write "None" under
 - What I asked for: An explanation of setInterval and clearInterval for r the Daily special countdown (my personal feature) .
 - What I kept, changed or rejected, and why: I kept the structure and wrote the TODO parts myself (for example handleChangeQty, handleRemove, the total and the validation rules).
 - One thing the AI got wrong and how I fixed it: none
+
+## Week 4
+
+- Tool(s): Claude
+- What I asked for: how to gets the cart from useCart() intead of an onAdd prop
+- What I kept, changed or rejected, and why: i change it into onClick={() => addToCart(item)}
+,also i make dailyspecials on the homepage linking to its vendor page
+"<p className="muted">
+From <Link to={`/vendor/${vendor.id}`}>{vendor.name}</Link>
+</p>"
+- One thing the AI got wrong and how I fixed it: ...
+
+## Week 5
+
+- Tool(s): Claude
+- What I asked for:why my web page goes blank after i run the code
+- What I kept, changed or rejected, and why: i forgot to import :"
+  import LoginPage from "./pages/LoginPage.jsx";
+  import RegisterPage from "./pages/RegisterPage.jsx";
+  import ProtectedRoute from "./components/ProtectedRoute.jsx";"
+  in the App.jsx
+- One thing the AI got wrong and how I fixed it: ...
