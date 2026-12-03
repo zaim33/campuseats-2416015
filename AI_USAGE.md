@@ -45,3 +45,12 @@ From <Link to={`/vendor/${vendor.id}`}>{vendor.name}</Link>
   import ProtectedRoute from "./components/ProtectedRoute.jsx";"
   in the App.jsx
 - One thing the AI got wrong and how I fixed it: ...
+
+## Week 6
+
+- Tool(s): Gemini
+- questions asked:
+- Why my web page goes blank after running the code
+- Why the order status tracker stays grey and how to fix it
+- What I kept, changed or rejected, and why:I forgot to import `LoginPage`, `RegisterPage`, and `ProtectedRoute` in `App.jsx` and fixed those imports; I removed the trailing space in `"Preparing "` in Firestore so the status badge matched; I added `special: true` and `specialEndsAt` on an existing menu item in Firestore
+- One thing the AI got wrong and how I fixed it: none
